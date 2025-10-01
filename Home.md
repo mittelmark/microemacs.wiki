@@ -19,3 +19,5 @@ xset fp rehash
 ```
 
 For more details look at: https://github.com/bjasspa/jasspa/wiki/fonts
+
+[[PlayGround]]

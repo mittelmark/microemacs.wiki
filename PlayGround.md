@@ -1,3 +1,5 @@
 \[ E = mc^2 \]
 
-[Link?]
+[A Link?](hi)
+
+\[No Link?\](hi)
